@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chauhan Electricals</title>
+
+    <!-- Premium Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f2f4f7;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #0d47a1, #1976d2);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 42px;
+            margin: 0;
+            font-weight: 700;
+        }
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        /* Navigation */
+        nav {
+            background: #0d47a1;
+            padding: 12px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        nav a {
+            color: white;
+            margin: 0 18px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+        }
+        nav a:hover {
+            opacity: 0.7;
+        }
+
+        /* Sections */
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            margin-top: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        h2 {
+            color: #0d47a1;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        h3 {
+            color: #1976d2;
+            margin-top: 25px;
+        }
+        ul {
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        /* Footer */
+        footer {
+            background: #0d47a1;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Chauhan Electricals</h1>
+    <p>Premium Electrical Products & Professional Repair Services</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to Chauhan Electricals</h2>
+    <p>We provide high‑quality electrical items and expert electrical services with a focus on safety, reliability, and customer satisfaction. From bulbs and switches to complete house wiring, we deliver premium solutions for homes, shops, and offices.</p>
+
+    <ul>
+        <li>✔️ Genuine electrical products</li>
+        <li>✔️ House wiring & fitting</li>
+        <li>✔️ Switchboard repair & installation</li>
+        <li>✔️ Fast, safe & affordable service</li>
+    </ul>
+</section>
+
+<section id="products">
+    <h2>Our Products</h2>
+    <ul>
+        <li>LED bulbs, tube lights, panel lights</li>
+        <li>Switches, sockets, holders</li>
+        <li>Modular switchboards</li>
+        <li>MCBs, distribution boards</li>
+        <li>Wires & copper cables</li>
+        <li>Extension boards</li>
+        <li>Fan capacitors</li>
+        <li>Doorbells, adapters, chargers</li>
+        <li>Electrical accessories</li>
+    </ul>
+
+    <h3>Best Sellers</h3>
+    <ul>
+        <li>Long‑life LED bulbs</li>
+        <li>Premium modular switches</li>
+        <li>High‑quality copper wiring</li>
+    </ul>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <ul>
+        <li>Switchboard repair & installation</li>
+        <li>Fan repair & fitting</li>
+        <li>Light fitting (bulbs, panels, tube lights)</li>
+        <li>Socket replacement</li>
+        <li>Short‑circuit fixing</li>
+        <li>MCB installation</li>
+        <li>Inverter wiring check</li>
+        <li>Complete house wiring (new & renovation)</li>
+    </ul>
+
+    <h3>Why Choose Us</h3>
+    <ul>
+        <li>Experienced electrician</li>
+        <li>Safe & reliable work</li>
+        <li>Quick response</li>
+        <li>Affordable pricing</li>
+    </ul>
+</section>
+
+<section id="about">
+    <h2>About Chauhan Electricals</h2>
+    <p>Chauhan Electricals is committed to delivering premium electrical products and professional services. With years of experience, we ensure safe installations, reliable repairs, and genuine electrical items. Our mission is to provide dependable electrical solutions with honesty, expertise, and customer satisfaction.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Shop Name:</strong> Chauhan Electricals</p>
+    <p><strong>Address:</strong> F‑Block, Gyan Market, Saraswati Enclave</p>
+    <p><strong>Phone / WhatsApp:</strong> (Add your number here)</p>
+    <p><strong>Opening Hours:</strong> Mon–Sun: 9:00 AM – 9:00 PM</p>
+</section>
+
+<footer>
+    © 2026 Chauhan Electricals — Premium Electrical Solutions
+</footer>
+
+</body>
+</html>
